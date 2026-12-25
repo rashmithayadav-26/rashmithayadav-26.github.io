@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rashmitha Yadav | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#170c2e;--panel:#251545;--ink:#f6f1ff;--coral:#ff7a6b;--mint:#5eead4;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.65 'DM Sans',system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;line-height:1.1}
+h2{font-size:2.2rem;margin-bottom:1.25rem;color:var(--mint)}
+a{color:var(--mint)}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wrap{max-width:66rem;margin:auto;padding:0 1.25rem}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid #3d2a66}
+nav .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding-top:.9rem;padding-bottom:.9rem}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--coral)}
+nav a:first-child{margin-right:auto;font:800 1.2rem Syne,sans-serif}
+.hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:4rem;align-items:center;padding-top:4rem;padding-bottom:4rem}
+.photo{aspect-ratio:4/5;position:relative;border-radius:45% 55% 40% 60%/55% 45% 55% 45%;background:var(--panel);box-shadow:16px 16px 0 var(--coral);display:grid;place-items:center;font:800 4rem Syne,sans-serif;overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(2.6rem,7vw,5rem);margin-bottom:1rem}
+.btn{display:inline-block;margin:1.5rem .5rem 0 0;padding:.7rem 1.4rem;border-radius:.6rem;border:2px solid var(--coral);color:var(--ink);text-decoration:none;font-weight:600}
+.btn.fill{background:var(--coral);color:var(--bg)}
+.strip{background:var(--mint);color:var(--bg);overflow:hidden;white-space:nowrap;font:700 1.2rem Syne,sans-serif;padding:.8rem 0}
+.strip div{display:inline-block;animation:run 25s linear infinite}
+.strip span{padding:0 1.2rem}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding-top:4rem;padding-bottom:1rem}
+.card{background:var(--panel);border-radius:1.2rem;padding:1.5rem}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1.25rem 0}
+.shots img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:.6rem;transition:transform .2s}
+.shots img:hover{transform:scale(1.04)}
+footer{padding-top:3rem;padding-bottom:3rem}
+@media (max-width:45rem){.hero{grid-template-columns:1fr;gap:3rem}.photo{width:75%;margin:auto}}
+@media (prefers-reduced-motion:reduce){.strip div{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="#top">Rashmitha</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<header id="top" class="wrap hero">
+  <div class="photo">RY<img src="photo.jpg" alt="Rashmitha Yadav" onerror="this.remove()"></div>
+  <div>
+    <h1>Rashmitha Yadav</h1>
+    <p>CSE (AIML) student who builds web applications for everyday problems.</p>
+    <a class="btn fill" href="#projects">See my work</a>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<div class="strip" aria-hidden="true"><div><span>TypeScript ✦ React ✦ Next.js ✦ Supabase ✦ Tailwind CSS ✦ Git ✦</span><span>TypeScript ✦ React ✦ Next.js ✦ Supabase ✦ Tailwind CSS ✦ Git ✦</span></div></div>
+
+<main class="wrap">
+  <section id="about">
+    <h2>About me</h2>
+    <p>I'm studying Computer Science Engineering (AI &amp; ML). I enjoy turning a real problem into a working web app, and I'm growing my skills in Python and machine learning.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="card">
+      <h3>CivicVoice</h3>
+      <p>Report local civic problems, support community concerns and track how complaints get resolved.</p>
+      <div class="shots">
+        <img src="https://raw.githubusercontent.com/rashmithayadav-26/CivicVoice/main/public/civicvoice-home.png.png" alt="CivicVoice homepage">
+        <img src="https://raw.githubusercontent.com/rashmithayadav-26/CivicVoice/main/public/civicvoice-issues.png.png" alt="CivicVoice issues page">
+        <img src="https://raw.githubusercontent.com/rashmithayadav-26/CivicVoice/main/public/civicvoice-report.png.png" alt="CivicVoice report form">
+      </div>
+      <a href="https://civic-voice-coral-eta.vercel.app/">Try the live demo</a> or <a href="https://github.com/rashmithayadav-26/CivicVoice">read the source code</a>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p><strong>Frontend:</strong> HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS</p>
+    <p><strong>Backend:</strong> Supabase</p>
+    <p><strong>Tools:</strong> Git, GitHub, VS Code</p>
+    <p><strong>Learning:</strong> Python and machine learning</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I'm open to learning opportunities and collaboration.</p>
+    <a class="btn fill" href="mailto:rashmithayadav26@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/rashmitha-yadav-8b5531400">LinkedIn</a>
+    <a class="btn" href="https://github.com/rashmithayadav-26">GitHub</a>
+  </section>
+</main>
+<footer class="wrap">Rashmitha Yadav, 2026</footer>
+</body>
+</html>
