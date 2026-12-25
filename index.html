@@ -26,10 +26,6 @@ nav a:first-child{margin-right:auto;font:800 1.2rem Syne,sans-serif}
 h1{font-size:clamp(2.6rem,7vw,5rem);margin-bottom:1rem}
 .btn{display:inline-block;margin:1.5rem .5rem 0 0;padding:.7rem 1.4rem;border-radius:.6rem;border:2px solid var(--coral);color:var(--ink);text-decoration:none;font-weight:600}
 .btn.fill{background:var(--coral);color:var(--bg)}
-.strip{background:var(--mint);color:var(--bg);overflow:hidden;white-space:nowrap;font:700 1.2rem Syne,sans-serif;padding:.8rem 0}
-.strip div{display:inline-block;animation:run 25s linear infinite}
-.strip span{padding:0 1.2rem}
-@keyframes run{to{transform:translateX(-50%)}}
 section{padding-top:4rem;padding-bottom:1rem}
 .card{background:var(--panel);border-radius:1.2rem;padding:1.5rem}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1.25rem 0}
@@ -37,7 +33,11 @@ section{padding-top:4rem;padding-bottom:1rem}
 .shots img:hover{transform:scale(1.04)}
 footer{padding-top:3rem;padding-bottom:3rem}
 @media (max-width:45rem){.hero{grid-template-columns:1fr;gap:3rem}.photo{width:75%;margin:auto}}
-@media (prefers-reduced-motion:reduce){.strip div{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#skills p{background:var(--panel);border-left:5px solid var(--coral);border-radius:.6rem;padding:.9rem 1.2rem;margin-bottom:.7rem}
+#skills strong{color:var(--mint);margin-right:.4rem}
+.card h3{font-size:1.6rem;margin-bottom:.5rem}
+footer{margin-top:2rem;border-top:1px solid #3d2a66}
 </style>
 </head>
 <body>
@@ -47,13 +47,12 @@ footer{padding-top:3rem;padding-bottom:3rem}
   <div class="photo">RY<img src="photo.jpg" alt="Rashmitha Yadav" onerror="this.remove()"></div>
   <div>
     <h1>Rashmitha Yadav</h1>
-    <p>CSE (AIML) student who builds web applications for everyday problems.</p>
+    <p>3rd-year CSE (AIML) student who builds web applications for everyday problems.</p>
     <a class="btn fill" href="#projects">See my work</a>
     <a class="btn" href="#contact">Get in touch</a>
   </div>
 </header>
 
-<div class="strip" aria-hidden="true"><div><span>TypeScript ✦ React ✦ Next.js ✦ Supabase ✦ Tailwind CSS ✦ Git ✦</span><span>TypeScript ✦ React ✦ Next.js ✦ Supabase ✦ Tailwind CSS ✦ Git ✦</span></div></div>
 
 <main class="wrap">
   <section id="about">
@@ -94,4 +93,3 @@ footer{padding-top:3rem;padding-bottom:3rem}
 <footer class="wrap">Rashmitha Yadav, 2026</footer>
 </body>
 </html>
-
