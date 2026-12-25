@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rashmitha Yadav | CSE (AIML) Student</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf9ff;--ink:#22123f;--plum:#4c1d95;--berry:#9d174d;--line:#ded5f0;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#170d2b;--ink:#f1ebff;--plum:#c4b5fd;--berry:#f9a8d4;--line:#3b2a63;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(3rem,11vw,6.5rem);font-weight:800;margin-bottom:1rem}
+h2{font-size:2rem;color:var(--plum);margin-bottom:1rem}
+a{color:var(--berry)}
+a:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+.wrap{max-width:62rem;margin:auto;padding:0 1.25rem}
+header{background:linear-gradient(120deg,#4c1d95,#9d174d 60%,#c2410c);color:#fff;padding:5rem 0 4rem}
+header p{max-width:34rem;font-size:1.2rem}
+nav{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+nav a{color:#fff;border:2px solid #fff;border-radius:2rem;padding:.45rem 1.2rem;text-decoration:none;font-weight:600}
+nav a:hover{background:#fff;color:#4c1d95}
+section{padding:3.5rem 0;border-bottom:1px solid var(--line)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem;margin:1.5rem 0}
+figure img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:.6rem}
+figcaption{font-size:.95rem;margin-top:.35rem}
+dl{display:grid;grid-template-columns:9rem 1fr;gap:.6rem 1rem}
+dt{font-weight:600;color:var(--plum)}
+footer{padding:2rem 0;font-size:.95rem}
+@media (max-width:30rem){dl{grid-template-columns:1fr;gap:.1rem}dd{margin-bottom:.8rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Rashmitha Yadav</h1>
+    <p>I'm a CSE (AIML) student. I build web applications that solve everyday problems, and I'm growing my skills in Python and machine learning.</p>
+    <nav>
+      <a href="#project">See my project</a>
+      <a href="https://github.com/rashmithayadav-26">GitHub</a>
+      <a href="https://www.linkedin.com/in/rashmitha-yadav-8b5531400">LinkedIn</a>
+      <a href="mailto:rashmithayadav26@gmail.com">Email me</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="project">
+    <h2>CivicVoice</h2>
+    <p>A platform where people can report local civic problems, support community concerns and track how complaints get resolved.</p>
+    <div class="shots">
+      <figure><img src="https://raw.githubusercontent.com/rashmithayadav-26/CivicVoice/main/public/civicvoice-home.png.png" alt="CivicVoice homepage"><figcaption>Homepage</figcaption></figure>
+      <figure><img src="https://raw.githubusercontent.com/rashmithayadav-26/CivicVoice/main/public/civicvoice-issues.png.png" alt="CivicVoice issues list and map"><figcaption>Explore issues and map</figcaption></figure>
+      <figure><img src="https://raw.githubusercontent.com/rashmithayadav-26/CivicVoice/main/public/civicvoice-report.png.png" alt="CivicVoice report form"><figcaption>Report a complaint</figcaption></figure>
+    </div>
+    <p><a href="https://civic-voice-coral-eta.vercel.app/">Try the live demo</a> or <a href="https://github.com/rashmithayadav-26/CivicVoice">read the source code</a>.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl>
+      <dt>Frontend</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS</dd>
+      <dt>Backend</dt><dd>Supabase</dd>
+      <dt>Tools</dt><dd>Git, GitHub, VS Code</dd>
+      <dt>Learning now</dt><dd>Python and machine learning</dd>
+    </dl>
+  </section>
+</main>
+
+<footer class="wrap">Rashmitha Yadav, 2026</footer>
+</body>
+</html>
